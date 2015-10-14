@@ -28,9 +28,6 @@ Major changes include structural changes, such as adding a column to the tabular
 1. Issue is referred to TWG for feasibility, cost, and impact assessment.
 3. VWG reviews TWG assessment and makes a recommendation to the ITS.
 1. ITS makes recommendation to the CC.
-4. CC approves the proposed modification.
-5. VWG curator communicates CC decision to the Techie and the TWG.
-6. Techie implements the change in a fork or branch of the vocabulary, and submits a pull-request.
-  * Assistance is available as required from the TWG
-7. VWG approves and validates the change for merging.
-8. TWG performs the merge and releases a new version, incrementing the minor version digit (e.g. `x.1.x` -> `x.2.0`) 
+4. CC discusses and approves the proposed modification.
+5. VWG refers CC decision to the TWG for scheduling and implementation.
+8. After implementation, TWG releases a new version, incrementing the major version digit (e.g. `1.x.x` -> `2.0.0`) 
